@@ -1,0 +1,77 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual environments
+venv/
+.venv/
+env/
+.env/
+cuda/
+
+# Data files (too large for git)
+data/processed/
+data/tokenized*/
+data/nanogpt_format/
+*.csv
+*.bin
+*.pt
+*.pkl
+
+# Large data files in parent directories
+../Data*/
+../Cuoi_Ki/
+../Data_Analist/
+Data*/
+Cuoi_Ki/
+Data_Analist/
+*.csv
+*.xlsx
+*.xls
+
+# Model outputs
+out-*/
+checkpoints/
+models/
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
+
+# Large datasets
+Sentiment-Reasoning/
+*.xlsx
+*.xls
+
+# System
+.DS_Store
+Thumbs.db
+*.log
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Git LFS
+*.bin filter=lfs diff=lfs merge=lfs -text
+*.pt filter=lfs diff=lfs merge=lfs -text
